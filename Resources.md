@@ -15,6 +15,8 @@
 ### Condition-specific
 * EMBL
 
-## Sp
+## Splicing
+* [Interactive splicing browser](http://jiaqianwulab.org/braincell/RNASeq.html)
+* [Cell type-specific splicing](https://web.stanford.edu/group/barres_lab/brain_rnaseq.html) (scroll to the bottom)
 
 ## Protein expression 
