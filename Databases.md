@@ -1,4 +1,4 @@
-# Databases
+
 ## Disease-causing genetic mutations
 * Malacard
 * 
